@@ -197,9 +197,6 @@ export function CinematicLanding() {
   // attached before the user has a chance to interact.
   useAntiPiracy(true);
 
-  if (audience === "recruiter") {
-    return <RecruiterLanding />;
-  }
   // Absolute URL the CV download QR points to. In dev it's the local
   // origin (works on phones on the same WiFi via the network host),
   // in prod it's the production domain. The TanStack server route at
@@ -216,6 +213,10 @@ export function CinematicLanding() {
   useEffect(() => {
     setCvUrl(`${window.location.origin}/cv`);
   }, []);
+
+  if (audience === "recruiter") {
+    return <RecruiterLanding />;
+  }
 
   return (
     <div lang={lang} className="cin-landing relative w-full overflow-x-hidden bg-paper text-ink">
