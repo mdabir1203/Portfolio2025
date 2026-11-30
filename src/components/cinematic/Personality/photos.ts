@@ -174,7 +174,7 @@ export const PERSONALITY_PHOTOS: PersonalityPhoto[] = [
     id: 'f-passport',
     src: '/images/PassportPic_Abir.jpg',
     alt: 'Abir in a borrowed studio in Satwa',
-    caption: 'Q3 2026, available now',
+    caption: 'Q4 2026, available now',
     place: 'Satwa, Dubai',
     note: 'Suit on loan. UAE Company Visa, no sponsorship needed.',
     span: 'square',

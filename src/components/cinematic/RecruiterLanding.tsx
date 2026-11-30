@@ -80,7 +80,7 @@ export function RecruiterLanding() {
             <span className="text-paper/40">/</span>
             <span>Dubai, UAE · {dubaiTime} GST</span>
             <span className="text-paper/40">/</span>
-            <span>Available Q3 2026</span>
+            <span>Available Q4 2026 · GCC budget-burn ready</span>
             <span className="text-paper/40">/</span>
             <span>UAE Company Visa · No sponsorship</span>
           </div>
@@ -152,7 +152,7 @@ export function RecruiterLanding() {
           <div className="mt-14 grid grid-cols-2 gap-3 md:grid-cols-4">
             <Signal
               label="Availability"
-              value="Q3 2026"
+              value="Q4 2026"
               sub="UAE Company Visa held"
               highlight
             />
@@ -357,7 +357,7 @@ const HOWTO_LD = {
       "@type": "HowToStep",
       position: 5,
       name: "Decide and onboard",
-      text: "Decision within 5 working days. UAE Company Visa means onboarding in Dubai is 1–2 weeks, not 6. Start date negotiable from Q3 2026.",
+      text: "Decision within 5 working days. UAE Company Visa means onboarding in Dubai is 1–2 weeks, not 6. Start date negotiable from Q4 2026.",
     },
   ],
 };

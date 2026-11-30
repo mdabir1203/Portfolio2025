@@ -1,13 +1,6 @@
+// @vitest-environment node
 import { describe, it, expect } from "vitest";
-import { z } from "zod";
-
-// Re-test the contact schema validation logic in isolation —
-// the actual Resend call requires a live API key and is not unit-tested here.
-const contactSchema = z.object({
-  name: z.string().min(2).max(100),
-  email: z.string().email().max(320),
-  message: z.string().min(10).max(2000),
-});
+import { contactSchema } from "./contact";
 
 describe("contactSchema", () => {
   const valid = { name: "Alice", email: "alice@example.com", message: "Hello, I'd like to connect!" };

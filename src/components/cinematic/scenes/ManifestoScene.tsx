@@ -59,7 +59,7 @@ export function ManifestoScene() {
             opacity={beat2Opacity}
             clip={beat2Clip}
             number="02."
-            text="Predictable ROI beats clever demos — every time."
+            text="Q4 doesn't reward demos. It rewards shipped work with a number attached."
           />
           <Beat
             y={beat3Y}

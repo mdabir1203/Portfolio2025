@@ -37,7 +37,7 @@ export function getTranslations(lang: Lang) {
 export const translations = {
   en: {
     nav: {
-      available: 'AVAILABLE — Q3 2026',
+      available: 'AVAILABLE — Q4 2026',
       work: 'Work',
       stack: 'Stack',
       contact: 'Contact',
@@ -47,8 +47,8 @@ export const translations = {
     },
     hero: {
       tag: '// Creative Technologist · Dubai · 2026',
-      pitch: 'Technology is valuable when it creates leverage — I help GCC founders, SMEs and enterprises turn emerging technologies into business advantage. Sense → Understand → Predict → Decide → Act → Measure → Learn.',
-      emphasisWords: ['AI', 'workflows', 'predictable', 'ROI.'] as readonly string[],
+      pitch: "Q4 is when GCC budgets unlock or expire. I ship measurable work before year-end — AED 111K recovered in 30 days at AbaYa-Track, not a deck. Sense → Understand → Predict → Decide → Act → Measure → Learn.",
+      emphasisWords: ['Q4', 'GCC', 'AED', '111K', 'Measure.'] as readonly string[],
       cta: "Let's Talk",
       linkedin: 'LinkedIn',
       location: 'Dubai, UAE · Open to KSA & remote',
@@ -269,7 +269,7 @@ export const translations = {
   },
   ar: {
     nav: {
-      available: 'متاح — الربع الثالث 2026',
+      available: 'متاح — الربع الرابع 2026',
       work: 'الأعمال',
       stack: 'التقنيات',
       contact: 'تواصل',
@@ -460,7 +460,7 @@ export const translations = {
   // ───────────────────────────────────────────────────────────────────────
   bn: {
     nav: {
-      available: 'পাওয়া যাচ্ছে — Q3 2026',
+      available: 'পাওয়া যাচ্ছে — Q4 2026',
       work: 'কাজ',
       stack: 'স্ট্যাক',
       contact: 'যোগাযোগ',
@@ -547,7 +547,7 @@ export const translations = {
   // ───────────────────────────────────────────────────────────────────────
   de: {
     nav: {
-      available: 'VERFÜGBAR — Q3 2026',
+      available: 'VERFÜGBAR — Q4 2026',
       work: 'Arbeit',
       stack: 'Stack',
       contact: 'Kontakt',

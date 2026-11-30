@@ -39,7 +39,7 @@ const ALIASES = [
 ];
 const TITLE = "Mohammad Abir Abbas — Creative Technologist, AI Strategist & Emerging Technology Architect · Dubai, UAE";
 const DESCRIPTION =
-  "Mohammad Abir Abbas — Creative Technologist, AI Strategist & Emerging Technology Architect in Dubai, UAE. Working at the intersection of AI, product, systems architecture, business strategy and physical operations — helping founders, SMEs and enterprises across the GCC turn emerging technologies into business advantage. Built AbaYa-Track (AED 111K recovered, 11.1:1 V:C). Available Q3 2026.";
+  "Mohammad Abir Abbas — Creative Technologist, AI Strategist & Emerging Technology Architect in Dubai, UAE. Working at the intersection of AI, product, systems architecture, business strategy and physical operations — helping founders, SMEs and enterprises across the GCC turn emerging technologies into business advantage. Built AbaYa-Track (AED 111K recovered, 11.1:1 V:C). Available Q4 2026.";
 const ROLE_LINE =
   "Creative Technologist, AI Strategist & Emerging Technology Architect · Dubai, UAE";
 const OPERATING_PRINCIPLE =
@@ -417,7 +417,7 @@ export const Route = createRootRoute({
       { name: "twitter:label2", content: "Location" },
       { name: "twitter:data2", content: "Dubai, UAE (open to KSA & remote)" },
       { name: "twitter:label3", content: "Availability" },
-      { name: "twitter:data3", content: "Q3 2026 — UAE Company Visa, no sponsorship needed" },
+      { name: "twitter:data3", content: "Q4 2026 — UAE Company Visa, no sponsorship needed" },
 
       // Geo (Dubai primary, GCC-wide service area)
       { name: "geo.region", content: "AE-DU" },

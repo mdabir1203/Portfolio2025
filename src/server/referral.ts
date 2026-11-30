@@ -27,11 +27,16 @@ import { Resend } from "resend";
 import { z } from "zod";
 import { readSubscriber, writeSubscriber, patchSubscriber, type Subscriber } from "./referral-store";
 
-const subscribeSchema = z.object({
-  email: z.string().email().max(320),
-  name: z.string().max(120).optional(),
-  code: z.string().max(40).default("intro"),
-  ref: z.string().max(40).optional(),
+export const subscribeSchema = z.object({
+  email: z.string().trim().email().max(320),
+  name: z
+    .string()
+    .trim()
+    .max(120)
+    .regex(/^[^\u0000-\u001F\u007F]*$/u)
+    .optional(),
+  code: z.string().regex(/^[A-Za-z0-9_-]{1,40}$/).default("intro"),
+  ref: z.string().trim().regex(/^[A-Za-z0-9_-]{1,40}$/).optional(),
   ts: z.number().int().nonnegative().optional(),
 });
 
@@ -44,7 +49,7 @@ const CAL_URL = "https://cal.com/abir-abbas/15min";
 const FROM = "Abir Abbas <abir@getwaved.ai>";
 
 export const subscribeReferral = createServerFn({ method: "POST" })
-  .inputValidator(subscribeSchema)
+  .validator(subscribeSchema)
   .handler(async ({ data }) => {
     const apiKey = process.env.RESEND_API_KEY;
     const resend = apiKey ? new Resend(apiKey) : null;
@@ -98,7 +103,7 @@ export const subscribeReferral = createServerFn({ method: "POST" })
 
 /** Mark a subscriber as unsubscribed. */
 export const unsubscribeReferral = createServerFn({ method: "POST" })
-  .inputValidator(z.object({ email: z.string().email() }))
+  .validator(z.object({ email: z.string().email() }))
   .handler(async ({ data }) => {
     const patched = await patchSubscriber(data.email, { unsubscribed_at: Date.now() });
     return { success: true, found: !!patched };

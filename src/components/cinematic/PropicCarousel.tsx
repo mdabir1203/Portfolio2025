@@ -231,7 +231,7 @@ export function PropicCarousel({ className }: PropicCarouselProps) {
                 loading={i === 0 ? "eager" : "lazy"}
                 {...(i === 0
                   ? { fetchPriority: "high" as const }
-                  : { fetchpriority: "low" })}
+                  : { fetchPriority: "low" as const })}
                 decoding={i === 0 ? "sync" : "async"}
                 width={720}
                 height={720}
