@@ -9,35 +9,20 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as WorkRouteImport } from './routes/work'
-import { Route as RecruiterRouteImport } from './routes/recruiter'
-import { Route as PreviewRouteImport } from './routes/preview'
-import { Route as CvRouteImport } from './routes/cv'
-import { Route as ConnectRouteImport } from './routes/connect'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ConnectRouteImport } from './routes/connect'
+import { Route as CvRouteImport } from './routes/cv'
+import { Route as PreviewRouteImport } from './routes/preview'
+import { Route as RecruiterRouteImport } from './routes/recruiter'
+import { Route as WorkRouteImport } from './routes/work'
 import { Route as CIndexRouteImport } from './routes/c/index'
 import { Route as CCodeRouteImport } from './routes/c/$code'
-import { Route as ApiReferralWebhookRouteImport } from './routes/api/referral/webhook'
 import { Route as ApiReferralUnsubscribeRouteImport } from './routes/api/referral/unsubscribe'
+import { Route as ApiReferralWebhookRouteImport } from './routes/api/referral/webhook'
 
-const WorkRoute = WorkRouteImport.update({
-  id: '/work',
-  path: '/work',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const RecruiterRoute = RecruiterRouteImport.update({
-  id: '/recruiter',
-  path: '/recruiter',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PreviewRoute = PreviewRouteImport.update({
-  id: '/preview',
-  path: '/preview',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CvRoute = CvRouteImport.update({
-  id: '/cv',
-  path: '/cv',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ConnectRoute = ConnectRouteImport.update({
@@ -45,9 +30,24 @@ const ConnectRoute = ConnectRouteImport.update({
   path: '/connect',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const CvRoute = CvRouteImport.update({
+  id: '/cv',
+  path: '/cv',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PreviewRoute = PreviewRouteImport.update({
+  id: '/preview',
+  path: '/preview',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RecruiterRoute = RecruiterRouteImport.update({
+  id: '/recruiter',
+  path: '/recruiter',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorkRoute = WorkRouteImport.update({
+  id: '/work',
+  path: '/work',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CIndexRoute = CIndexRouteImport.update({
@@ -60,14 +60,14 @@ const CCodeRoute = CCodeRouteImport.update({
   path: '/c/$code',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiReferralWebhookRoute = ApiReferralWebhookRouteImport.update({
-  id: '/api/referral/webhook',
-  path: '/api/referral/webhook',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const ApiReferralUnsubscribeRoute = ApiReferralUnsubscribeRouteImport.update({
   id: '/api/referral/unsubscribe',
   path: '/api/referral/unsubscribe',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiReferralWebhookRoute = ApiReferralWebhookRouteImport.update({
+  id: '/api/referral/webhook',
+  path: '/api/referral/webhook',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -162,32 +162,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/work': {
-      id: '/work'
-      path: '/work'
-      fullPath: '/work'
-      preLoaderRoute: typeof WorkRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/recruiter': {
-      id: '/recruiter'
-      path: '/recruiter'
-      fullPath: '/recruiter'
-      preLoaderRoute: typeof RecruiterRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/preview': {
-      id: '/preview'
-      path: '/preview'
-      fullPath: '/preview'
-      preLoaderRoute: typeof PreviewRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/cv': {
-      id: '/cv'
-      path: '/cv'
-      fullPath: '/cv'
-      preLoaderRoute: typeof CvRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/connect': {
@@ -197,11 +176,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ConnectRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/cv': {
+      id: '/cv'
+      path: '/cv'
+      fullPath: '/cv'
+      preLoaderRoute: typeof CvRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/preview': {
+      id: '/preview'
+      path: '/preview'
+      fullPath: '/preview'
+      preLoaderRoute: typeof PreviewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/recruiter': {
+      id: '/recruiter'
+      path: '/recruiter'
+      fullPath: '/recruiter'
+      preLoaderRoute: typeof RecruiterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/work': {
+      id: '/work'
+      path: '/work'
+      fullPath: '/work'
+      preLoaderRoute: typeof WorkRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/c/': {
@@ -218,18 +218,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CCodeRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/referral/webhook': {
-      id: '/api/referral/webhook'
-      path: '/api/referral/webhook'
-      fullPath: '/api/referral/webhook'
-      preLoaderRoute: typeof ApiReferralWebhookRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/api/referral/unsubscribe': {
       id: '/api/referral/unsubscribe'
       path: '/api/referral/unsubscribe'
       fullPath: '/api/referral/unsubscribe'
       preLoaderRoute: typeof ApiReferralUnsubscribeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/referral/webhook': {
+      id: '/api/referral/webhook'
+      path: '/api/referral/webhook'
+      fullPath: '/api/referral/webhook'
+      preLoaderRoute: typeof ApiReferralWebhookRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
