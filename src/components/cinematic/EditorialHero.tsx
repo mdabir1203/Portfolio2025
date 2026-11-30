@@ -113,7 +113,7 @@ export function EditorialHero() {
           <div className="md:col-span-8">
             <div className="cin-hero-eyebrow mb-6 flex flex-wrap items-center gap-3">
               <PulseDot size={9} />
-              <span>Available · Q3 2026</span>
+              <span>Available · Q4 2026</span>
               <span className="text-ink-faint">/</span>
               <span>Dubai, UAE · Open to KSA &amp; remote</span>
             </div>
@@ -159,7 +159,7 @@ export function EditorialHero() {
               into business advantage. The AbaYa-Track Delivery Module
               recovered <strong className="text-ink">AED 111,246</strong> of
               trapped manufacturing backlog in 30 days at 11.1:1
-              value-to-cost. Available Q3 2026.
+              value-to-cost. Available Q4 2026.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">

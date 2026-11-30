@@ -291,10 +291,7 @@ export function CinematicHero() {
             style={{ opacity: titleOpacity }}
           >
             <p className="cin-hero-pitch col-span-1 max-w-2xl text-lg leading-relaxed text-foreground/75 md:col-span-7 md:text-xl">
-              I deploy AI workflows that protect enterprise assets and
-              recapture thousands of engineering hours â€” turning{" "}
-              <span className="text-foreground">"magic" tech</span> into{" "}
-              <span className="text-foreground">predictable ROI.</span>
+              {tx.hero.pitch}
             </p>
             <div className="cin-hero-cta-row col-span-1 flex flex-wrap items-center gap-3 md:col-span-5 md:justify-end">
               <a
@@ -383,9 +380,9 @@ export function CinematicHero() {
                 <div className="font-display text-xl leading-tight md:text-2xl">
                   Available
                   <br />
-                  <span className="text-foreground/70">Q3 2026</span>
+                  <span className="text-foreground/70">Q4 2026</span>
                 </div>
-                <div className="mt-auto text-sm text-foreground/60">Open across GCC</div>
+                <div className="mt-auto text-sm text-foreground/60">Q4 budget-burn ready</div>
               </div>
             </BentoCell>
 

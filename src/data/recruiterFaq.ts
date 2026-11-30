@@ -19,7 +19,7 @@ export const RECRUITER_FAQ: FAQItem[] = [
   },
   {
     q: "Where is Abir based, and where will he actually show up?",
-    a: "Dubai, UAE — already on the ground. UAE Company Visa held, no sponsorship needed. Available Q3 2026 for Creative Technologist, AI Strategist, Emerging Technology Architect, Solutions Engineer, Platform Engineer, and Developer Experience roles across Dubai, Abu Dhabi, Riyadh, NEOM, and worldwide remote. He'll be in your office on day one, not day thirty.",
+    a: "Dubai, UAE — already on the ground. UAE Company Visa held, no sponsorship needed. Available Q4 2026 for Creative Technologist, AI Strategist, Emerging Technology Architect, Solutions Engineer, Platform Engineer, and Developer Experience roles across Dubai, Abu Dhabi, Riyadh, NEOM, and worldwide remote. He'll be in your office on day one, not day thirty.",
     receipt: { label: "Visa status", href: "https://abir.getwaved.ai/abir.vcf" },
   },
   {
@@ -56,5 +56,10 @@ export const RECRUITER_FAQ: FAQItem[] = [
     q: "How fast does he actually reply, and how do you reach him?",
     a: "Within 24 hours, usually faster. The fastest path is the 15-minute intro chat at abir.getwaved.ai/connect — pick a slot, he confirms in an hour. Email: abir.abbas@proton.me. WhatsApp: +971 54 361 8066. LinkedIn: linkedin.com/in/abir-abbas. He'll send a tailored one-pager after the intro — mapped to your brief, not a template.",
     receipt: { label: "Connect", href: "/connect?code=intro&ref=faq" },
+  },
+  {
+    q: "Why Q4, and why now?",
+    a: "Q4 is when GCC companies either spend remaining budget or lose it — and when Q1 headcount gets locked. Abir ships before year-end: the AbaYa-Track Delivery Module recovered AED 111,246 in 30 days. UAE Company Visa means onboarding in 1–2 weeks, not 6. Available Q4 2026 across Dubai, Abu Dhabi, Riyadh, NEOM, and remote — start date negotiable inside the quarter.",
+    receipt: { label: "Case study", href: "#case-study" },
   },
 ];

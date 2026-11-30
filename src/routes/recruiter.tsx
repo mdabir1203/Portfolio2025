@@ -44,7 +44,7 @@ const HOWTO_LD = {
       "@type": "HowToStep",
       position: 5,
       name: "Decide and onboard",
-      text: "Decision within 5 working days. UAE Company Visa means onboarding in Dubai is 1–2 weeks, not 6. Start date negotiable from Q3 2026.",
+      text: "Decision within 5 working days. UAE Company Visa means onboarding in Dubai is 1–2 weeks, not 6. Start date negotiable from Q4 2026.",
     },
   ],
 };
@@ -57,12 +57,12 @@ export const Route = createFileRoute("/recruiter")({
   head: () => ({
     meta: [
       {
-        title: "Recruiter Brief — Mohammad Abir Abbas · Creative Technologist Dubai (Q3 2026, no sponsorship)",
+        title: "Recruiter Brief — Mohammad Abir Abbas · Creative Technologist Dubai (Q4 2026, no sponsorship)",
       },
       {
         name: "description",
         content:
-          "Recruiter brief for Mohammad Abir Abbas — Creative Technologist, AI Strategist & Emerging Technology Architect in Dubai, UAE. Available Q3 2026 across UAE, KSA, and remote. UAE Company Visa, no sponsorship. Recent wins: AbaYa-Track AED 111K recovered (11.1:1 V:C), Wavelink NFC, SmartSwap (MIT Hacknation 2026), RedAGPT (Redis 2024).",
+          "Recruiter brief for Mohammad Abir Abbas — Creative Technologist, AI Strategist & Emerging Technology Architect in Dubai, UAE. Available Q4 2026 across UAE, KSA, and remote. UAE Company Visa, no sponsorship. Recent wins: AbaYa-Track AED 111K recovered (11.1:1 V:C), Wavelink NFC, SmartSwap (MIT Hacknation 2026), RedAGPT (Redis 2024).",
       },
       {
         name: "keywords",
@@ -74,21 +74,21 @@ export const Route = createFileRoute("/recruiter")({
       { property: "og:url", content: "https://abir.getwaved.ai/recruiter" },
       {
         property: "og:title",
-        content: "Recruiter Brief — Mohammad Abir Abbas · Creative Technologist Dubai (Q3 2026, no sponsorship)",
+        content: "Recruiter Brief — Mohammad Abir Abbas · Creative Technologist Dubai (Q4 2026, no sponsorship)",
       },
       {
         property: "og:description",
         content:
-          "AbaYa-Track AED 111K recovered (11.1:1 V:C), Wavelink NFC, SmartSwap MIT 2026, RedAGPT Redis 2024. Available Q3 2026 — UAE Company Visa, no sponsorship.",
+          "AbaYa-Track AED 111K recovered (11.1:1 V:C), Wavelink NFC, SmartSwap MIT 2026, RedAGPT Redis 2024. Available Q4 2026 — UAE Company Visa, no sponsorship.",
       },
       {
         name: "twitter:title",
-        content: "Recruiter Brief — Mohammad Abir Abbas · AI Architect Dubai (Q3 2026, no sponsorship)",
+        content: "Recruiter Brief — Mohammad Abir Abbas · AI Architect Dubai (Q4 2026, no sponsorship)",
       },
       {
         name: "twitter:description",
         content:
-          "AbaYa-Track AED 111K recovered (11.1:1 V:C) · Wavelink · SmartSwap MIT 2026 · RedAGPT Redis 2024. Available Q3 2026 — UAE Company Visa, no sponsorship.",
+          "AbaYa-Track AED 111K recovered (11.1:1 V:C) · Wavelink · SmartSwap MIT 2026 · RedAGPT Redis 2024. Available Q4 2026 — UAE Company Visa, no sponsorship.",
       },
     ],
     links: [

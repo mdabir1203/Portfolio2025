@@ -553,7 +553,7 @@ export function CinemaMode() {
               END OF REEL
             </div>
             <div className="mt-4 font-display text-4xl text-ink md:text-5xl">
-              Available · Q3 2026.
+              Available · Q4 2026.
             </div>
             <div className="mt-3 text-sm text-ink/65">
               abir.abbas@proton.me · +971 054 361 8066
